@@ -42,5 +42,7 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 
+![image](https://github.com/vishnukumar74518-cmyk/EX.-No.-3.1.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION/blob/b99d709e9ed5d705f29c98c77f7a41395f0d26f7/Screenshot%202026-11-26%20184938.png)
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
